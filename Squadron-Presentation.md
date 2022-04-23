@@ -16,5 +16,9 @@
 
 **Squadron is a multithreading library, providing cross-platform workers and worker pools in Dart to offload CPU-bound or long running tasks.**
 
-Squadron takes care of all plumbing aspects between your code running in the main app, and your code running in platform threads. ALl you have to do is implement the services you want to run in a separate thread as a [WorkerService](https://pub.dev/documentation/squadron/latest/squadron_service/WorkerService-class.html), then wrap that service in a [Worker](https://pub.dev/documentation/squadron/latest/squadron_worker/Worker-class.html). You can then use [Workers](https://pub.dev/documentation/squadron/latest/squadron_worker/Worker-class.html) straight away, or use a [WorkerPool](https://pub.dev/documentation/squadron/latest/squadron_worker/WorkerPool-class.html) to parallelize multiple tasks.
+Squadron takes care of all plumbing aspects between your code running in the main app, and your code running in platform threads.
+
+All you have to do is implement the services you want to run in a separate thread as a [WorkerService](https://pub.dev/documentation/squadron/latest/squadron_service/WorkerService-class.html) class, then wrap that service class in a [Worker](https://pub.dev/documentation/squadron/latest/squadron_worker/Worker-class.html).
+
+You can then use [Workers](https://pub.dev/documentation/squadron/latest/squadron_worker/Worker-class.html) straight away, or use a [WorkerPool](https://pub.dev/documentation/squadron/latest/squadron_worker/WorkerPool-class.html) to parallelize multiple tasks.
 
