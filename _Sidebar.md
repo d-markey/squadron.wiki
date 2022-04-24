@@ -1,0 +1,1 @@
+[API Reference](https://pub.dev/documentation/squadron/latest)
