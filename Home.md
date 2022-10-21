@@ -2,7 +2,7 @@
 [![Dart Platforms](https://badgen.net/pub/dart-platform/squadron)](https://pub.dev/packages/squadron)
 [![Flutter Platforms](https://badgen.net/pub/flutter-platform/squadron)](https://pub.dev/packages/squadron)
 
-[![License](https://badgen.net/pub/license/squadron)](https://github.com/d-markey/squadron/blob/master/LICENSE)
+[![License](https://img.shields.io/github/license/d-markey/squadron)](https://github.com/d-markey/squadron/blob/master/LICENSE)
 [![Null Safety](https://img.shields.io/badge/null-safety-brightgreen)](https://dart.dev/null-safety)
 [![Dart Style](https://img.shields.io/badge/style-lints-40c4ff)](https://pub.dev/packages/lints)
 [![Pub Points](https://badgen.net/pub/points/squadron)](https://pub.dev/packages/squadron/score)
