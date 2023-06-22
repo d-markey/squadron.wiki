@@ -29,7 +29,7 @@ Offload CPU-bound and long running tasks and give your mobile and Web apps some 
 </td>
 </tr></table>
 
-**Squadron is a multithreading library for Dart and FLutter applications, providing cross-platform workers and worker pools to offload CPU-bound or long running tasks.**
+**Squadron is a multithreading library for Dart and Flutter applications, providing cross-platform workers and worker pools to offload CPU-bound or long running tasks.**
 
 Squadron takes care of all plumbing aspects to have your code run in platform threads ([Isolates][ext1] or [Web Workers][ext2]) while keeping it callable from your main app code seamlessly. Developers simply focus on implementing the services that will run in separate threads, and on wrapping those services in Squadron [Workers][2].
 
