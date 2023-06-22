@@ -1,6 +1,6 @@
 <table><tr>
 <td>
-  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" style="width: 180px;" />
+  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" width="120" alt="Squadron logo" />
 </td>
 <td>
 

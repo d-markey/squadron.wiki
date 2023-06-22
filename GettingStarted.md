@@ -1,10 +1,10 @@
 <table><tr>
 <td>
-  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" style="width: 180px;" />
+  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" width="120" alt="Squadron logo" />
 </td>
 <td>
 
-## **Squadron**
+**Squadron**
 
 Multithreading and worker pools in Dart.
 
@@ -29,9 +29,7 @@ Offload CPU-bound and long running tasks and give your mobile and Web apps some 
 </td>
 </tr></table>
 
-# Getting Started
-
-## Add `squadron` to your project's dependencies
+### Add `squadron` to your project's dependencies
 
 This documentation is based on Squadron version 5.1.3. To use Squadron in your project, make sure you reference the Squadron package from your `pubspec.yaml` file:
 
@@ -43,7 +41,7 @@ dependencies:
   # ...
 ```
 
-## Use `squadron_builder` -- highly recommended!
+### Use `squadron_builder` -- highly recommended!
 
 For the best development experience, it is highly recommended to use `squadron_builder` along with `squadron`. While Squadron provides all the building blocks to implement truely cross-platform multithreading, using Squadron on its own requires writing a fair amount of boilerplate code.
 

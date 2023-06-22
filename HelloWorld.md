@@ -1,10 +1,10 @@
 <table><tr>
 <td>
-  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" style="width: 180px;" />
+  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" width="120" alt="Squadron logo" />
 </td>
 <td>
 
-## **Squadron**
+**Squadron**
 
 Multithreading and worker pools in Dart.
 
@@ -28,8 +28,6 @@ Offload CPU-bound and long running tasks and give your mobile and Web apps some 
 
 </td>
 </tr></table>
-
-# Hello, World!
 
 You're now ready to write your first Squadron service. It can be as simple as:
 
