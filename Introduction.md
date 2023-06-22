@@ -4,7 +4,7 @@
 </td>
 <td>
 
-## **Squadron**
+**Squadron**
 
 Multithreading and worker pools in Dart.
 
@@ -28,8 +28,6 @@ Offload CPU-bound and long running tasks and give your mobile and Web apps some 
 
 </td>
 </tr></table>
-
-# Introduction
 
 Dart is a programming language developed by Google, designed for building high-performance, cross-platform applications. Applications built with Dart can run in various environments, including Web browsers, mobile devices, desktops, and servers.
 

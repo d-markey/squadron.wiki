@@ -1,10 +1,10 @@
 <table><tr>
 <td>
-  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" style="width: 180px;" />
+  <img src="https://raw.githubusercontent.com/d-markey/squadron/main/squadron_logo.svg" width="180" />
 </td>
 <td>
 
-## **Squadron**
+**Squadron**
 
 Multithreading and worker pools in Dart.
 
