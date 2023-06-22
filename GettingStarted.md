@@ -31,11 +31,11 @@ Offload CPU-bound and long running tasks and give your mobile and Web apps some 
 
 ### Add `squadron` to your project's dependencies
 
-This documentation is based on Squadron version 5.1.3. To use Squadron in your project, make sure you reference the Squadron package from your `pubspec.yaml` file:
+This documentation is based on Squadron version 5.1.2. To use Squadron in your project, make sure you reference the Squadron package from your `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  squadron: ^5.1.3
+  squadron: ^5.1.2
   # ...
   # other dependencies used by your app
   # ...
