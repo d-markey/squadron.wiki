@@ -1,12 +1,12 @@
-[Home](Home.md)
+[Home](Home)
 
 ---
 
-[Introduction](Introduction.md)
+[Introduction](Introduction)
 
-[Getting Started](GettingStarted.md)
+[Getting Started](GettingStarted)
 
-[Hello, World!](HelloWorld.md)
+[Hello, World!](HelloWorld)
 
 ---
 
