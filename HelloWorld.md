@@ -23,7 +23,7 @@ class HelloWorld {
 }
 ```
 
-Use `build_runner` to generate the code for workers:
+Use `build_runner` to generate the worker code:
 
 ```shell
 dart run build_runner build
@@ -36,7 +36,7 @@ You're now ready to execute the service in a separate thread and call it from yo
 import 'hello_world.dart';
 
 void main() async {
-    final worker = HelloWorldWorker(); // instantiate a worker for HelloWorld
+    final worker = HelloWorldWorker(); // instantiate a worker thread for HelloWorld
     await worker.start(); // optional - Squadron will automatically start workers as necessary
     print(await worker.hello());
     print(await worker.hello('Mary'));
