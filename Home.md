@@ -1,4 +1,4 @@
-**[Squadron][pub_s] is a multithreading library for Dart and Flutter applications, providing cross-platform workers and worker pools to offload CPU-bound or long running tasks.**
+**[Squadron][pub_s] is a multithreading library for Dart and Flutter applications, providing cross-platform workers and worker pools to offload CPU-bound and long running tasks.**
 
 Squadron takes care of all plumbing aspects to have your code run in platform threads while keeping it callable from your app's main thread seamlessly.
 
