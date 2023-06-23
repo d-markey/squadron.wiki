@@ -1,6 +1,6 @@
 <table style="width:100%;border-collapse:collapse;padding:0px;margin:0px;border:0px;"><tr><td>
 
-Dart is a programming language developed by Google, designed for building high-performance, cross-platform applications. Applications built with Dart can run in various environments, including Web browsers, mobile devices, desktops, and servers.
+[Dart][dart] is a programming language developed by Google, designed for building high-performance, cross-platform applications. Applications built with Dart can run in various environments, including Web browsers, mobile devices, desktops, and servers.
 
 When running a Dart application, especially in asynchronous scenarios, an event loop plays a crucial role in managing and coordinating the execution of tasks within the program. The event loop is a fundamental concept in event-driven programming, allowing an application to handle multiple concurrent tasks without blocking or waiting for each task to complete before moving on to the next one. Instead, the event loop continuously monitors and dispatches events and tasks, ensuring efficient and non-blocking execution.
 
@@ -52,6 +52,7 @@ This dichotomy makes it hard to write code that will run happily on both native 
 [pub_s]: https://pub.dev/packages/squadron
 [pub_sb]: https://pub.dev/packages/squadron_builder
 
+[dart]: https://dart.dev/
 [dart_i]: https://api.dart.dev/dart-isolate/Isolate-class.html
 [dart_w]: https://api.dart.dev/dart-html/Worker-class.html
 [dart_mi]: https://dart.dev/language/concurrency#the-main-isolate

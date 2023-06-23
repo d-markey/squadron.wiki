@@ -1,16 +1,16 @@
 **[Squadron][pub_s] is a multithreading library for Dart and Flutter applications, providing cross-platform workers and worker pools to offload CPU-bound or long running tasks.**
 
-Squadron takes care of all plumbing aspects to have your code run in platform threads while keeping it callable from your main app code seamlessly.
+Squadron takes care of all plumbing aspects to have your code run in platform threads while keeping it callable from your app's main thread seamlessly.
 
 Developers simply focus on implementing the services that need to run in Squadron [Workers][doc_w].
 
-Squadron comes with annotations leveraged by companion package [squadron_builder][pub_sb] to automatically generate the boilerplate code necessary to initialize and wrap custom services into workers and worker pools!
+Squadron comes with annotations leveraged by companion package [squadron_builder][pub_sb] to automatically generate boilerplate code. This code is necessary to initialize and wrap custom services into workers and worker pools. It can be written manually, but using `squadron_builder` instead is highly recommended.
 
 Typical use-cases:
 
-* **fight UI jank**: execute code that creates UI jank in a single [Worker][doc_w] -- it will not run faster, but will help keep the app responsive to user actions.
+* **fight UI jank**: execute code that creates UI jank in a single [Worker][doc_w] -- it will not run faster, but will help keep the app responsive to user actions!
 
-* **parallelize computations**: distribute workloads to a set of [Workers][doc_w] or to a [WorkerPool][doc_wp] -- this will help get results quicker.
+* **parallelize computations**: distribute workloads to a set of [Workers][doc_w] or to a [WorkerPool][doc_wp] -- this will help get results quicker!
 
 ---
 
