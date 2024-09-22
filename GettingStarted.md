@@ -1,10 +1,10 @@
 ### Add `squadron` to your project's dependencies
 
-This documentation is based on [Squadron][pub_s] version 5.1.2. To use Squadron in your project, make sure you reference the `squadron` package from your `pubspec.yaml` file:
+This documentation is based on [Squadron][pub_s] version 6.0. To use Squadron in your project, make sure you reference the `squadron` package from your `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  squadron: ^5.1.2
+  squadron: ^6.0.0
   # ...
   # other dependencies used by your app
   # ...
@@ -12,16 +12,16 @@ dependencies:
 
 ### Use `squadron_builder` -- highly recommended!
 
-For the best development experience, it is highly recommended to use [squadron_builder][pub_sb] along with `squadron`. While Squadron provides all the building blocks to implement truely cross-platform multithreading, using Squadron on its own requires writing a fair amount of boilerplate code.
+For the best development experience, it is highly recommended to use [squadron_builder][pub_sb] along with `squadron`. While Squadron provides all the building blocks to implement cross-platform multithreading, using Squadron on its own requires writing a fair amount of boilerplate code.
 
-Luckily, Squadron comes with a set of annotations that can be used to decorate service classes and methods intended to run in their own threads. These annotations will be used at build time by `squadron_builder` to generate the boilerplate code automatically.
+Squadron comes with a set of annotations that can be used to decorate service classes and methods intended to run in their own threads. These annotations will be used at build time by `squadron_builder` to generate the boilerplate code automatically.
 
 To enable code generation, the first step is to add a development dependency to `build_runner` and `squadron_builder`:
 
 ```yaml
 dev_dependencies:
-  build_runner: ^2.4.5
-  squadron_builder: ^2.3.1
+  build_runner:
+  squadron_builder: ^6.0.0
   # ...
   # other dev dependencies used by your app
   # ...

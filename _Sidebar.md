@@ -10,5 +10,9 @@
 
 ---
 
+[Squadron 5](Squadron_5)
+
+---
+
 [API Reference](https://pub.dev/documentation/squadron/latest)
 
