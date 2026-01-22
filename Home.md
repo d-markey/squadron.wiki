@@ -36,7 +36,7 @@
 
 ### 👋 1. Introduction
 *   [Getting Started](Getting-Started) - Set up your first Squadron project.
-*   [Installation and Generation](Installation-and-Generation) - configuring `build_runner` and generating worker code.
+*   [Installation and Generation](Installation-and-Generation) - Configuring `build_runner` and generating worker code.
 
 ### ⚛️ 2. Core Concepts
 *   [Defining Services](Defining-Services) - How to write `@SquadronService` classes and `@SquadronMethod`s.
@@ -53,7 +53,7 @@
 *   [Worker Orchestration](Worker-Orchestration) - Making workers collaborate with `@sharedService`.
 *   [Service Setup](Service-Setup) - Initializing services and configuring threads.
 *   [Task Cancellation](Task-Cancellation) - Cancelling running tasks gracefully.
-*   [Streams and Events](Streams-and-Events) - streaming data from background workers.
+*   [Streams and Events](Streams-and-Events) - Streaming data from background workers.
 *   [Observability and Logging](Observability-and-Logging) - Debugging and logging from background threads.
 
 ### 💀 5. The Gory Details
@@ -66,6 +66,6 @@
 *   [Troubleshooting](Troubleshooting) - Common issues and solutions.
 *   [Report an Issue](https://github.com/d-markey/squadron/issues) - Found a bug? Let us know on GitHub!
 *   [Squadron on pub.dev](https://pub.dev/packages/squadron) - Version history and package scores.
-*   [API Documentation](https://pub.dev/documentation/squadron/latest/) - Detailed API reference on pub.dev.
+*   [API Documentation](https://pub.dev/documentation/squadron/latest/) - Detailed API reference on [pub.dev](https://pub.dev).
 
 
