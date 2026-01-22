@@ -68,6 +68,4 @@
 *   [Squadron on pub.dev](https://pub.dev/packages/squadron) - Version history and package scores.
 *   [API Documentation](https://pub.dev/documentation/squadron/latest/) - Detailed API reference on pub.dev.
 
----
-💖 **Support the project!** [Sponsor d-markey](https://github.com/sponsors/d-markey) on GitHub.
 
