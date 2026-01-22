@@ -13,7 +13,7 @@ Squadron embraces Dart's "Write once, run everywhere" philosophy, but the underl
 *   **Technology**: `Web Worker`.
 *   **Memory**: Completely separate global scope.
 *   **Serialization**: Uses the browser's `postMessage` system.
-    *   **Dart Types are lost in-transit**: Objects are effectively serialized to JS objects/primitives and must be reconstructed (cast or converted) on the other side. Squadron handles this automatically for primitive types. (Marshaling)[Marshaling] is required for custom types.
+    *   **Dart Types are lost in-transit**: Objects are effectively serialized to JS objects/primitives and must be reconstructed (cast or converted) on the other side. Squadron handles this automatically for primitive types. [Marshaling](Marshaling) is required for custom types.
     *   **`int` vs `double`**: JavaScript (and by extension `postMessage`) treats all numbers as doubles. Squadron handles casting this back to `int` for you, but be aware of the underlying transformation.
 
 ## Building for Web
@@ -35,3 +35,5 @@ dart compile wasm "lib/hello.web.g.dart" -o "web/workers/hello.web.g.dart.wasm"
 ```
 
 *Ensure your `@SquadronService(baseUrl: ...)` matches the folder where you output these files (e.g. `~/workers`).*
+
+Next Step: Learn more about [Data Transfer and Types](Data-Transfer-and-Types).

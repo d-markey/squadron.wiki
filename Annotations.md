@@ -69,3 +69,5 @@ Common interfaces:
 ## @sharedService
 
 A special annotation used when a service instance needs to be passed to and shared by multiple workers. This is useful for singleton-like behavior where different workers need to access common state or resources.
+
+Next Step: Learn more about [Workers and Pools](Workers-and-Pools).

@@ -58,3 +58,5 @@ The `MarshalingContext` is optional but powerful. It is used to:
 2.  **Handle Cycles**: Circular references (A -> B -> A) are supported if context is used.
 
 To enable it, typically you don't need to do anything special; Squadron manages the context if your marshaler accepts it.
+
+Next Step: Learn more about [Converters](Converters).

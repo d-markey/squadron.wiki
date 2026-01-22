@@ -48,3 +48,5 @@ Arguments must be:
 
 ## Private Members
 Private methods and fields are not exposed to the generated Worker. You can use them for internal logic within the service thread.
+
+Next Step: Learn more about [Annotations](Annotations).

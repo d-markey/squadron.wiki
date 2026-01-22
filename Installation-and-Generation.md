@@ -46,3 +46,5 @@ To ensure generated code is formatted, you can use the `--delete-conflicting-out
 ```bash
 dart run build_runner build --delete-conflicting-outputs
 ```
+
+Next Step: Learn more about [Defining Services](Defining-Services).

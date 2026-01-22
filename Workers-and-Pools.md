@@ -49,3 +49,5 @@ pool.stop(); // Stops all workers
 
 *   **`start()`**: Explicitly starts the worker/pool. If you don't call it, it will auto-start on the first task, but explicit start allows catching initialization errors early.
 *   **`stop()`**: Crucial. Terminates the underlying Isolates/Workers. If you forget this, your app (especially Dart VM apps) might not exit because the background isolates keep the process alive.
+
+Next Step: Learn more about [Platform Support](Platform-Support).

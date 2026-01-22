@@ -29,3 +29,6 @@ The Browser uses `worker.postMessage()`.
 
 ## Custom Types
 To send a custom class (e.g., `User`, `Product`), you **must** use a **Marshaler**. See [Marshaling](Marshaling) for details.
+
+Next Step: Learn more about [Marshaling](Marshaling).
+*   [Converters](Converters) - Handling platform-specific type differences (e.g. `int` vs `double` on Web).
