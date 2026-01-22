@@ -52,7 +52,7 @@ The `PlatformThreadHook` is defined as:
 typedef PlatformThreadHook = FutureOr<void> Function(PlatformThread thread);
 ```
 *   **On Native**: `PlatformThread` is an `Isolate`.
-*   **On Web**: `PlatformThread` is a `Worker` from package `web`.
+*   **On Web**: `PlatformThread` is a `Worker` from `package:web`.
 
 ### Key Differences
 

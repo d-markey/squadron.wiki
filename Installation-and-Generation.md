@@ -32,7 +32,7 @@ For a service file named `my_service.dart`, Squadron intends to generate:
 
 1.  **`my_service.worker.g.dart`**: Contains the `MyServiceWorker` and `MyServiceWorkerPool` classes. This is the code you interact with in your main app.
     *   *Usage*: You must include `part 'my_service.worker.g.dart';` in your service file.
-2.  **`my_service.activator.g.dart`**: Contains platform-specific bootstrap code (`SquadronActivators`).
+2.  **`my_service.activator.g.dart`**
     *   *Usage*: You must import this file: `import 'my_service.activator.g.dart';`.
 
 ## Configuration

@@ -54,7 +54,11 @@ Run the build runner to generate the worker plumbing:
 dart run build_runner build
 ```
 
-This will create `hello_world.worker.g.dart` and `hello_world.activator.g.dart`.
+This will generate several files:
+
+*   `hello_world.worker.g.dart`
+*   `hello_world.activator.g.dart`
+*   Other files for platform-specific implementations.
 
 ## 4. Use the Worker
 
