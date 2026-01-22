@@ -6,11 +6,12 @@ Examples in the Squadron repository itself use this manual approach.
 
 ## Anatomy of a Squadron Service
 
-A complete Squadron implementation consists of 4 main parts:
+A complete Squadron implementation consists of 5 main parts:
 
 1.  **Service Interface**: The defining contract.
 2.  **Service Implementation**: The actual business logic (runs on the worker thread).
 3.  **Service Client**: The proxy (runs on the main thread) that sends commands to the worker.
+2.  **Worker Entry Points**: The thread function that initializes the worker channel and service instance.
 4.  **Worker / WorkerPool**: The class you instantiate to manage the thread.
 
 ### 1. The Service Interface
@@ -75,7 +76,7 @@ This is the bridge between the OS thread and your code.
 void start(List args) => Squadron.run((startRequest) => MyServiceImpl(), args);
 ```
 
-**Web Entry Point (web.dart)**:
+**Web (JS/WASM) Entry Point**:
 ```dart
 void main() => Squadron.run((startRequest) => MyServiceImpl());
 ```
