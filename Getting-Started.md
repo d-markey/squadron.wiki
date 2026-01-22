@@ -8,7 +8,7 @@ Update your `pubspec.yaml` to include `squadron` in your dependencies and `squad
 
 ```yaml
 dependencies:
-  squadron: ^7.1.0
+  squadron: ^7.4.0
 
 dev_dependencies:
   build_runner:
@@ -80,4 +80,4 @@ void main() async {
 }
 ```
 
-Next Step: Learn more about [Installation and Generation](Installation-and-Generation.md).
+Next Step: Learn more about [Installation and Generation](Installation-and-Generation).

@@ -35,35 +35,35 @@
 ## 📑 Documentation Index
 
 ### 👋 1. Introduction
-*   [Getting Started](Getting-Started.md) - Set up your first Squadron project.
-*   [Installation and Generation](Installation-and-Generation.md) - configuring `build_runner` and generating worker code.
+*   [Getting Started](Getting-Started) - Set up your first Squadron project.
+*   [Installation and Generation](Installation-and-Generation) - configuring `build_runner` and generating worker code.
 
 ### ⚛️ 2. Core Concepts
-*   [Defining Services](Defining-Services.md) - How to write `@SquadronService` classes and `@SquadronMethod`s.
-*   [Annotations](Annotations.md) - Reference for `@SquadronService`, `@SquadronMethod`, and others.
-*   [Workers and Pools](Workers-and-Pools.md) - Managing `Worker` instances and `WorkerPool` scalability.
-*   [Platform Support](Platform-Support.md) - Details on compiling for Web (JS/Wasm) vs Native.
+*   [Defining Services](Defining-Services) - How to write `@SquadronService` classes and `@SquadronMethod`s.
+*   [Annotations](Annotations) - Reference for `@SquadronService`, `@SquadronMethod`, and others.
+*   [Workers and Pools](Workers-and-Pools) - Managing `Worker` instances and `WorkerPool` scalability.
+*   [Platform Support](Platform-Support) - Details on compiling for Web (JS/Wasm) vs Native.
 
 ### 🎯 3. Data & Type Safety
-*   [Data Transfer and Types](Data-Transfer-and-Types.md) - Understanding how data moves between threads.
-*   [Marshaling](Marshaling.md) - Handling custom objects and complex data structures.
-*   [Converters](Converters.md) - Handling platform-specific type differences (e.g. `int` vs `double` on Web).
+*   [Data Transfer and Types](Data-Transfer-and-Types) - Understanding how data moves between threads.
+*   [Marshaling](Marshaling) - Handling custom objects and complex data structures.
+*   [Converters](Converters) - Handling platform-specific type differences (e.g. `int` vs `double` on Web).
 
 ### 🚀 4. Advanced Topics
-*   [Worker Orchestration](Worker-Orchestration.md) - Making workers collaborate with `@sharedService`.
-*   [Service Setup](Service-Setup.md) - Initializing services and configuring threads.
-*   [Task Cancellation](Task-Cancellation.md) - Cancelling running tasks gracefully.
-*   [Streams and Events](Streams-and-Events.md) - streaming data from background workers.
-*   [Observability and Logging](Observability-and-Logging.md) - Debugging and logging from background threads.
+*   [Worker Orchestration](Worker-Orchestration) - Making workers collaborate with `@sharedService`.
+*   [Service Setup](Service-Setup) - Initializing services and configuring threads.
+*   [Task Cancellation](Task-Cancellation) - Cancelling running tasks gracefully.
+*   [Streams and Events](Streams-and-Events) - streaming data from background workers.
+*   [Observability and Logging](Observability-and-Logging) - Debugging and logging from background threads.
 
 ### 💀 5. The Gory Details
-*   [Manual Implementation](Manual-Implementation.md) - Understanding the inner workings without generation.
-*   [Channels Deep Dive](Channels-Deep-Dive.md) - How Squadron abstracts Isolates and Web Workers.
-*   [Internal Logging Mechanism](Internal-Logging-Mechanism.md) - How Squadron captures and forwards log output from worker threads.
-*   [Internal Cancelation Mechanism](Internal-Cancelation-Mechanism.md) - How signals are propagated appropriately to workers.
+*   [Manual Implementation](Manual-Implementation) - Understanding the inner workings without generation.
+*   [Channels Deep Dive](Channels-Deep-Dive) - How Squadron abstracts Isolates and Web Workers.
+*   [Internal Logging Mechanism](Internal-Logging-Mechanism) - How Squadron captures and forwards log output from worker threads.
+*   [Internal Cancelation Mechanism](Internal-Cancelation-Mechanism) - How signals are propagated appropriately to workers.
 
 ### 🛠️ 6. Reference
-*   [Troubleshooting](Troubleshooting.md) - Common issues and solutions.
+*   [Troubleshooting](Troubleshooting) - Common issues and solutions.
 *   [Report an Issue](https://github.com/d-markey/squadron/issues) - Found a bug? Let us know on GitHub!
 *   [Squadron on pub.dev](https://pub.dev/packages/squadron) - Version history and package scores.
 *   [API Documentation](https://pub.dev/documentation/squadron/latest/) - Detailed API reference on pub.dev.

@@ -28,4 +28,4 @@ The Browser uses `worker.postMessage()`.
 *   `SendPort` (Native only, for direct isolate comms).
 
 ## Custom Types
-To send a custom class (e.g., `User`, `Product`), you **must** use a **Marshaler**. See [Marshaling](Marshaling.md) for details.
+To send a custom class (e.g., `User`, `Product`), you **must** use a **Marshaler**. See [Marshaling](Marshaling) for details.

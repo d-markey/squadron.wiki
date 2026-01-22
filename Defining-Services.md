@@ -44,7 +44,7 @@ Arguments must be:
 *   Primitive types (`int`, `double`, `bool`, `String`).
 *   Standard collections (`List`, `Map`, `Set`) containing primitives.
 *   `TypedData` (e.g., `Uint8List`).
-*   Custom objects that are **transferable** or have a registered **Marshaler** (see [Marshaling](Marshaling.md)).
+*   Custom objects that are **transferable** or have a registered **Marshaler** (see [Marshaling](Marshaling)).
 
 ## Private Members
 Private methods and fields are not exposed to the generated Worker. You can use them for internal logic within the service thread.
