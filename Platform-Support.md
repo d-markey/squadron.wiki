@@ -13,7 +13,7 @@ Squadron embraces Dart's "Write once, run everywhere" philosophy, but the underl
 *   **Technology**: `Web Worker`.
 *   **Memory**: Completely separate global scope.
 *   **Serialization**: Uses the browser's `postMessage` system.
-    *   **Dart Types are lost**: Objects are effectively serialized to JS objects/primitives and must be reconstructed (cast or converted) on the other side.
+    *   **Dart Types are lost in-transit**: Objects are effectively serialized to JS objects/primitives and must be reconstructed (cast or converted) on the other side. Squadron handles this automatically for primitive types. (Marshaling)[Marshaling] is required for custom types.
     *   **`int` vs `double`**: JavaScript (and by extension `postMessage`) treats all numbers as doubles. Squadron handles casting this back to `int` for you, but be aware of the underlying transformation.
 
 ## Building for Web
