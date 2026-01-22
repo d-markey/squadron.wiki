@@ -1,6 +1,6 @@
-# Internal Logging Mechanism
-
 Squadron provides a sophisticated logging infrastructure that transparently captures log output from worker threads and forwards it to the main thread. This mechanism enables comprehensive observability of both Squadron's internal operations and your custom application logging.
+
+---
 
 ## How It Works
 

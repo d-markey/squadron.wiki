@@ -1,13 +1,15 @@
-# Platform Support
-
 Squadron embraces Dart's "Write once, run everywhere" philosophy, but the underlying threading mechanisms differ significantly between Native and Web.
 
+---
+
 ## Native (VM)
+
 *   **Technology**: `Isolate`.
 *   **Memory**: Isolates do not share memory. Data is passed via ports.
 *   **Serialization**: The Dart VM handles copying. Most standard objects can be sent directly.
 
 ## Web (Browser)
+
 *   **Technology**: `Web Worker`.
 *   **Memory**: Completely separate global scope.
 *   **Serialization**: Uses the browser's `postMessage` system.

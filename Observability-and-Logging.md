@@ -1,6 +1,6 @@
-# Observability and Logging
-
 Debugging background threads can be tricky because `print()` output might be swallowed, detached, or hard to associate with a specific worker.
+
+---
 
 ## Statistics
 

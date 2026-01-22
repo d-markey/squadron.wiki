@@ -1,6 +1,6 @@
-# Marshaling
-
 **Marshaling** is the process of converting a Dart object into a format that can be transferred across threads (usually a `List` or `Map` of primitives), and reconstructing it on the other side. This is essential for Web support.
+
+---
 
 ## Implementing `SquadronMarshaler`
 

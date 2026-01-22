@@ -1,5 +1,3 @@
-# Task Cancellation
-
 Squadron provides flexible mechanisms to cancel tasks, whether they are waiting in a queue or currently executing.
 
 Depending on your needs (canceling a specific calculation, managing queue load, or implementing timeouts), you can choose between **Cooperative Cancellation** (using Tokens) or **Task Management** (using Pool APIs).

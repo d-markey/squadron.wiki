@@ -1,6 +1,6 @@
-# Defining Services
-
 A **Service** in Squadron is where you define the business logic that needs to run in a separate thread.
+
+---
 
 ## The `@SquadronService` Annotation
 

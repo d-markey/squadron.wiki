@@ -1,6 +1,6 @@
-# Installation and Generation
-
 Squadron relies on code generation to create the "plumbing" code that allows your services to communicate across Isolate (Native) or Web Worker (Browser) boundaries transparently.
+
+---
 
 ## Dependencies
 

@@ -1,6 +1,6 @@
-# Workers and Pools
-
 Squadron provides two ways to consume your services: **Workers** and **Worker Pools**.
+
+---
 
 ## Workers (`Worker`)
 

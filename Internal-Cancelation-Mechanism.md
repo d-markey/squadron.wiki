@@ -1,8 +1,8 @@
-# Internal Cancelation Mechanism
-
 Cancellation in a multi-threaded environment is complex. Squadron implements a **cooperative cancellation** model that works across thread boundaries (Isolates and Web Workers).
 
 This document explains how Squadron propagates cancellation signals from the Main Thread (Client) to the Worker Thread, and eventually to your Service code.
+
+---
 
 ## The Architecture
 
@@ -71,7 +71,7 @@ Squadron **cannot** force-stop a running function in Dart.
 *   **Best Practice**: Check the token frequently in loops or between heavy compute steps.
 
 ### 2. `pool.cancel(task)` vs `token.cancel()`
-There is a subtle but important difference between cancelling a Task object and cancelling a Token. Please refer to [Task Cancellation: Comparison of Approaches](Task-Cancellation.md#3-comparison-of-approaches) for a detailed comparison.
+There is a subtle but important difference between cancelling a Task object and cancelling a Token. Please refer to [Task Cancellation: Comparison of Approaches](Task-Cancellation#3-comparison-of-approaches) for a detailed comparison.
 
 ### 3. Serialization Boundaries
 Because Dart Isolates do not share memory, the "Exception" thrown on the worker side is reconstructed on the main thread.

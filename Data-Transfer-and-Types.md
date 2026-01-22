@@ -1,6 +1,6 @@
-# Data Transfer and Types
-
 When a method is called on a Worker, arguments are passed from the Main Thread to the Worker Thread, and results are passed back. Unlike standard function calls, this involves **crossing thread boundaries**.
+
+---
 
 ## How Data Moves
 

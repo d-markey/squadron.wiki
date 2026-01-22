@@ -1,6 +1,6 @@
-# Getting Started with Squadron
-
 This guide will walk you through setting up a basic Squadron project.
+
+---
 
 ## 1. Add Dependencies
 

@@ -1,5 +1,3 @@
-# Service Setup
-
 Service setup in Squadron allows you to initialize your services and configure the threads they run in. This can be done either on the worker side (background thread) or on the main thread side.
 
 ---

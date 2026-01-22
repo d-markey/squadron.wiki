@@ -1,8 +1,8 @@
-# Manual Implementation (The Gory Details)
-
 While `squadron_builder` is excellent for rapid development, understanding how Squadron works "under the hood" is valuable for advanced scenarios, debugging, or when you need behavior not yet supported by the generator (like passing workers to workers).
 
-Most examples in the Squadron repository itself use this manual approach.
+Examples in the Squadron repository itself use this manual approach.
+
+---
 
 ## Anatomy of a Squadron Service
 

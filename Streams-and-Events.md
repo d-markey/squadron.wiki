@@ -1,6 +1,6 @@
-# Streams and Events
-
 Squadron supports `Stream<T>` as a return type for service methods, allowing workers to emit multiple events over time (e.g., progress updates, continuous data feeds).
+
+---
 
 ## Defining a Stream Method
 

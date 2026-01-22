@@ -1,5 +1,3 @@
-# Annotations
-
 Squadron uses annotations to guide the code generation process and handle complex scenarios like custom data types or platform-specific builds.
 
 ---

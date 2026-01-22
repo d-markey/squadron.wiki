@@ -1,6 +1,6 @@
-# Worker Orchestration
-
 Worker Orchestration is the process of making multiple workers collaborate to solve a task. In Squadron, this is achieved by passing one worker instance to another.
+
+---
 
 ## How it Works
 

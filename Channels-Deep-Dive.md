@@ -1,6 +1,6 @@
-# How Channels Work
-
 The **Channel** is the core abstraction in Squadron that handles communication between the Main Thread and the Worker. It normalizes the differences between `Isolate` (Dart VM) and `Web Worker` (Browser), providing a unified API.
+
+---
 
 ## The Concept
 

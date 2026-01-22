@@ -1,6 +1,6 @@
-# Converters
-
 Converters are low-level helpers in Squadron that handle type coercion when data arrives from another thread. You rarely interact with them directly unless writing custom Marshalers, but understanding them helps debug Web issues.
+
+---
 
 ## Types of Converters
 
