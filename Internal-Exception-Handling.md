@@ -1,5 +1,3 @@
-# Internal Exception Handling
-
 Handling exceptions across thread boundaries is a complex task. This page explains how Squadron manages errors that occur within background workers and ensures they are propagated back to the caller.
 
 ## The Exception Lifecycle

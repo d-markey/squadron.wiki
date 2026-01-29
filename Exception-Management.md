@@ -1,5 +1,3 @@
-# Exception Management
-
 When working with background workers in Squadron, exceptions that occur in a worker thread must be serialized to be sent back to the main thread (or whoever called the worker). By default, Squadron handles standard Dart exceptions by wrapping them in a `WorkerException`. However, you may want to use custom exception types to convey more specific error information.
 
 ## The `WorkerException` class
