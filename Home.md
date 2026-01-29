@@ -55,12 +55,14 @@
 *   [Task Cancellation](Task-Cancellation) - Cancelling running tasks gracefully.
 *   [Streams and Events](Streams-and-Events) - Streaming data from background workers.
 *   [Observability and Logging](Observability-and-Logging) - Debugging and logging from background threads.
+*   [Exception Management](Exception-Management) - Handling and customizing exceptions across threads.
 
 ### 💀 5. The Gory Details
 *   [Manual Implementation](Manual-Implementation) - Understanding the inner workings without generation.
 *   [Channels Deep Dive](Channels-Deep-Dive) - How Squadron abstracts Isolates and Web Workers.
 *   [Internal Logging Mechanism](Internal-Logging-Mechanism) - How Squadron captures and forwards log output from worker threads.
 *   [Internal Cancelation Mechanism](Internal-Cancelation-Mechanism) - How signals are propagated appropriately to workers.
+*   [Internal Exception Handling](Internal-Exception-Handling) - How exceptions are caught, serialized and propagated back.
 
 ### 🛠️ 6. Reference
 *   [Troubleshooting](Troubleshooting) - Common issues and solutions.
