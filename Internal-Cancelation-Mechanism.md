@@ -44,23 +44,40 @@ When the `WorkerRunner` receives the `_cancelTokenCommand`:
 
 ## The Flow
 
-```
-Main Thread                                     Worker Thread
------------                                     -------------
-   |                                                 |
-[User calls token.cancel()]                          |
-   |                                                 |
-   | --- (Control Msg: Cancel ID=123) ------------> [WorkerRunner]
-   |                                                 |    |
-   |                                                 |  [Update TokenRef ID=123]
-   |                                                 |    |
-   |                                            [Service Method Loop]
-   |                                            checks token.throwIfCanceled()
-   |                                            < THROW CanceledException >
-   |                                                 |
-   | <--- (Response: Error CanceledException) ------ |
-   |                                                 |
-[Future throws CanceledException]                    |
+```mermaid
+sequenceDiagram
+    autonumber
+    box "Main Thread (Client)" #f9f9f9
+    participant User as User Code
+    participant Client as Worker Client
+    end
+    
+    box "Worker Thread" #e1f5fe
+    participant Runner as WorkerRunner
+    participant Service as Service Method
+    end
+
+    User->>User: token.cancel()
+    User->>Client: Triggers cancellation
+    
+    Note over Client, Runner: Control Msg: Cancel ID=123 (Negative Command ID)
+    Client-->>Runner: _cancelTokenCommand (-3)
+    
+    rect rgb(240, 240, 240)
+    Note right of Runner: Update TokenRef ID=123
+    Runner->>Runner: Mark status = canceled
+    Runner->>Runner: Complete onCanceled future
+    end
+
+    loop Service Logic
+        Service->>Service: heavy computation or wait
+        Service->>Service: token.throwIfCanceled()
+    end
+    
+    Note right of Service: THROW CanceledException
+    Service-->>Runner: Exception bubbled up
+    Runner-->>Client: Response: Error CanceledException
+    Client-->>User: Future throws CanceledException
 ```
 
 ## Caveats and Limitations
