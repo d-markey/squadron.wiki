@@ -43,7 +43,7 @@ pool.stop(); // Stops all workers
 
 *   **`minWorkers`**: Minimum number of workers to keep alive.
 *   **`maxWorkers`**: Maximum number of workers to spawn.
-  *   **`maxParallel`**: How many pending tasks a single worker can handle queueing before the pool decides to spawn a new worker (up to `maxWorkers`).
+  *   **`maxParallel`**: How many tasks a single worker can execute in parallel before the pool decides to spawn a new worker (up to `maxWorkers`).
   
   ## Advanced Usage: Custom Task Execution
   
