@@ -43,7 +43,27 @@ pool.stop(); // Stops all workers
 
 *   **`minWorkers`**: Minimum number of workers to keep alive.
 *   **`maxWorkers`**: Maximum number of workers to spawn.
-*   **`maxParallel`**: How many pending tasks a single worker can handle queueing before the pool decides to spawn a new worker (up to `maxWorkers`).
+  *   **`maxParallel`**: How many pending tasks a single worker can handle queueing before the pool decides to spawn a new worker (up to `maxWorkers`).
+  
+  ## Advanced Usage: Custom Task Execution
+  
+  By default, calling a service method on a `WorkerPool` dispatches the call to an available worker. If you need to perform a sequence of operations on the *same* worker (e.g., a multi-step component initialization or a transactional job), you can use the `execute` method.
+  
+  `execute` allows you to provide a callback that receives a `Worker` instance. The pool ensures that:
+  1.  An available worker is reserved for your callback.
+  2.  No other tasks are scheduled on this worker until your callback completes.
+  3.  The worker is released back to the pool afterwards.
+  
+  ```dart
+  // Execute a sequence of operations on the same worker
+  await pool.execute((worker) async {
+    await worker.step1();
+    await worker.step2();
+    await worker.step3();
+  });
+  ```
+  
+  The same applies to `stream` for streaming operations.
 
 ## Lifecycle
 
