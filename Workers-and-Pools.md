@@ -8,7 +8,7 @@ A generated `Worker` (e.g., `MyServiceWorker`) represents a **single dedicated t
 
 *   **1 Instance = 1 Thread**.
 *   Requests are handled sequentially by that single thread.
-*   Best for: Stateful services where context must be preserved, or simple offloading.
+*   Best for: Simple task offloading. Services should generally be stateless, though stateful patterns are possible — see [Stateful Workers](Stateful-Workers).
 
 ```dart
 final worker = MyServiceWorker();
@@ -70,6 +70,8 @@ await pool.execute((worker) async {
 ```
 
 The same applies to `stream` for streaming operations.
+
+For a detailed guide on using `execute` with `maxParallel: 1` to achieve safe, transactional state across multiple calls, see [Stateful Workers](Stateful-Workers).
 
 ## Lifecycle
 

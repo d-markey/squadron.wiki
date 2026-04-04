@@ -51,6 +51,7 @@
 
 ### 🚀 4. Advanced Topics
 *   [Worker Orchestration](Worker-Orchestration) - Making workers collaborate with `@sharedService`.
+*   [Stateful Workers](Stateful-Workers) - Preserving state across calls with a worker pool.
 *   [Service Setup](Service-Setup) - Initializing services and configuring threads.
 *   [Task Cancellation](Task-Cancellation) - Cancelling running tasks gracefully.
 *   [Streams and Events](Streams-and-Events) - Streaming data from background workers.
